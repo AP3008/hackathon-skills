@@ -1,0 +1,13 @@
+{
+  "name": "hackathon-skills",
+  "owner": { "name": "AP3008" },
+  "description": "Hackathon skills: hack-init, hack-plan, hack-ship.",
+  "plugins": [
+    {
+      "name": "hackathon-skills",
+      "source": "./",
+      "description": "Put a repo into hackathon mode and guide coding agents from idea to a submittable MVP.",
+      "category": "productivity"
+    }
+  ]
+}

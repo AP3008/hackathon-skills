@@ -1,0 +1,8 @@
+{
+  "name": "hackathon-skills",
+  "version": "0.1.0",
+  "description": "Put a repo into hackathon mode and guide coding agents from idea to a submittable MVP.",
+  "author": { "name": "AP3008" },
+  "repository": "https://github.com/AP3008/hackathon-skills",
+  "keywords": ["hackathon", "mvp", "skills"]
+}
