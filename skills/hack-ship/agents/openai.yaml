@@ -1,0 +1,3 @@
+# Codex ignores disable-model-invocation; this keeps the skill user-invoked ($hack-ship).
+policy:
+  allow_implicit_invocation: false
