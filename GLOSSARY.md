@@ -35,6 +35,10 @@ _Avoid_: PRD, spec, plan
 A vertical, user-visible piece of behavior tracked as one issue, verified end to end before it is closed.
 _Avoid_: task, ticket, feature
 
+**Research issue**:
+An issue for an unknown that must be learned before dependent **Slices** can be planned or built.
+_Avoid_: spike, investigation
+
 **Verification mode**:
 How agents check their work in a **Hackathon repo**: human-only, dev-server check, or browser check.
 _Avoid_: test mode
@@ -45,10 +49,10 @@ Where **Slices** live for a **Hackathon repo**: local markdown (default), GitHub
 ### Skills
 
 **hack-init**:
-The user-invoked skill that applies the standardized files and interviews the user to write the **MVP doc**, **Project section** and **Issue tracker** config.
+The user-invoked skill that applies the standardized files and runs round 1 of the interview to write the **MVP doc**, **Project section** and **Issue tracker** config, then flows straight into **hack-plan**.
 
 **hack-plan**:
-The user-invoked skill that continues the interview into the project's details and pushes **Slices** to the **Issue tracker**. Can be re-run.
+The user-invoked skill that runs rounds 2+ of the interview until the plan is complete, pushing **Slices** and **Research issues** to the **Issue tracker** and revising the **MVP doc** when scope changes. Can be re-run.
 
 **hack-ship**:
 The user-invoked skill that verifies the app runs, reports loose ends, and writes submission assets.
