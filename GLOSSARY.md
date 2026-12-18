@@ -19,7 +19,7 @@ The standardized, script-owned section of a **Hackathon repo**'s AGENTS.md, iden
 _Avoid_: philosophy, MVP rules
 
 **Project section**:
-The agent-owned section of AGENTS.md holding this repo's stack, run command, conventions, **Verification mode** and **Overrides**.
+The agent-owned section of AGENTS.md holding this repo's stack, run command, conventions, **Verification mode**, **Push policy** and **Overrides**.
 _Avoid_: custom section, notes
 
 **Override**:
@@ -31,20 +31,27 @@ _Avoid_: PRD, spec, plan
 
 ### Building
 
-**Slice**:
-A vertical, user-visible piece of behavior tracked as one issue, verified end to end before it is closed.
-_Avoid_: task, ticket, feature
+**Issue**:
+One unit of multi-step work in the **Issue tracker**, sized so a human can review it as a single PR. Stands alone or belongs to an **Epic**. One-shot requests need no issue.
+_Avoid_: slice, task, ticket
+
+**Epic**:
+An overarching goal made up of many **Issues**.
+_Avoid_: feature, milestone
 
 **Research issue**:
-An issue for an unknown that must be learned before dependent **Slices** can be planned or built.
+An issue for an unknown that must be learned before dependent **Issues** can be planned or built.
 _Avoid_: spike, investigation
 
 **Verification mode**:
 How agents check their work in a **Hackathon repo**: human-only, dev-server check, or browser check.
 _Avoid_: test mode
 
+**Push policy**:
+How agents push commits in a **Hackathon repo**, set during **hack-init**: a separate branch per **Issue** (default, with a PR when `gh` is installed), straight to `main`, or never (the user pushes).
+
 **Issue tracker**:
-Where **Slices** live for a **Hackathon repo**: local markdown (default), GitHub Issues, or an MCP-connected tracker.
+Where **Issues** and **Epics** live for a **Hackathon repo**: local markdown (default), GitHub Issues, or an MCP-connected tracker (Linear, Jira, …). Agents operate it through `docs/agents/issue-tracker.md`.
 
 ### Skills
 
@@ -52,7 +59,7 @@ Where **Slices** live for a **Hackathon repo**: local markdown (default), GitHub
 The user-invoked skill that applies the standardized files and runs round 1 of the interview to write the **MVP doc**, **Project section** and **Issue tracker** config, then flows straight into **hack-plan**.
 
 **hack-plan**:
-The user-invoked skill that runs rounds 2+ of the interview until the plan is complete, pushing **Slices** and **Research issues** to the **Issue tracker** and revising the **MVP doc** when scope changes. Can be re-run.
+The user-invoked skill that runs rounds 2+ of the interview until the plan is complete, pushing **Issues**, **Epics** and **Research issues** to the **Issue tracker** and revising the **MVP doc** when scope changes. Can be re-run.
 
 **hack-ship**:
 The user-invoked skill that verifies the app runs, reports loose ends, and writes submission assets.

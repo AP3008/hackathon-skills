@@ -1,6 +1,6 @@
 ---
 name: hack-plan
-description: Grill the user in rounds about the hackathon project until the plan is complete, then push vertical-slice and research issues to the issue tracker. Re-runnable; revises docs/MVP.md when scope changes.
+description: Grill the user in rounds about the hackathon project until the plan is complete, then push issues (grouped into epics where useful) and research issues to the issue tracker. Re-runnable; revises docs/MVP.md when scope changes.
 disable-model-invocation: true
 ---
 
