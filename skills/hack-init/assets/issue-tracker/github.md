@@ -4,11 +4,38 @@ Issues live in this repo's GitHub Issues. Use the `gh` CLI, run from the repo ro
 
 ## Issues
 
-- **Create**: `gh issue create --title "<title>" --body "<what and why, and how to verify it>"`
+Every issue body has two sections:
+
+```markdown
+## What
+
+<2–4 lines: what changes and why>
+
+## Done when
+
+<observable behavior, checked with the Project section's Verification mode>
+```
+
+- **Create**: `gh issue create --title "<title>" --body "<body>"`
 - **List open issues**: `gh issue list`
 - **Read**: `gh issue view <number> --comments`
+- **Edit**: `gh issue edit <number> --title "<title>" --body "<body>"`
 - **Comment**: `gh issue comment <number> --body "<text>"`
 - **Close**: `gh issue close <number> --comment "<one-line note on what changed>"`
+
+## Blocked by
+
+End the body with a line `Blocked by #<number>, #<number>`. An issue is ready once every issue it lists is closed.
+
+## Research issues
+
+A research issue is titled `Research: <question>` and carries the `research` label:
+
+```sh
+gh label create research 2>/dev/null; gh issue create --title "Research: <question>" --label research --body "<body>"
+```
+
+It is done when its findings are written to `docs/research/<slug>.md`. Close it with a comment linking that file, then update the issues it blocks to match the findings.
 
 ## Epics
 

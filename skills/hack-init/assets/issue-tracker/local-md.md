@@ -10,18 +10,34 @@ One file per issue: `docs/issues/NNN-<slug>.md`, where `NNN` is the next free th
 ---
 status: open
 epic: <epic-slug>
+blocked_by: [<NNN>, <NNN>]
 ---
 
 # <title>
 
-<what and why, and how to verify it>
+## What
+
+<2–4 lines: what changes and why>
+
+## Done when
+
+<observable behavior, checked with the Project section's Verification mode>
 ```
 
-- **Create**: add the next numbered file with `status: open`. Leave out `epic` if the issue has none.
+- **Create**: add the next numbered file with `status: open`. Leave out `epic` and `blocked_by` when they don't apply.
 - **List open issues**: `grep -l '^status: open' docs/issues/*.md`
 - **Read**: open the file.
+- **Edit**: edit the file.
 - **Comment**: append a dated line under a `## Notes` heading at the end of the file.
 - **Close**: set `status: done` and append `Closed: <one-line note on what changed>`.
+
+## Blocked by
+
+`blocked_by` lists the numbers of the issues that must close first. An issue is ready once every issue it lists is `done`.
+
+## Research issues
+
+A research issue is titled `Research: <question>`. It is done when its findings are written to `docs/research/<slug>.md`. Close it with a note linking that file, then update the issues it blocks to match the findings.
 
 ## Epics
 
