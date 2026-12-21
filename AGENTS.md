@@ -7,7 +7,7 @@ Issues live in Linear, project `hackathon-skills` (P-ADA-4) in team ADA, managed
 ### Speaking to user
 
 - Be concise when talking to the user. Sacrifice grammar for the sake of concision.
-- Commit directly with the git CLI as the user, not as Claude: use the configured git identity, and add no `Co-Authored-By: Claude` trailer or "Generated with Claude" line.
+- Commit directly with the git CLI as the user, not as the agent: use the configured git identity, and add no `Co-Authored-By: Agent` trailer or "Generated with Agent" line.
 - Do feature work on a separate branch (e.g. `feat/<name>`), never directly on `main`. Create a pull request against main and clean-up the branch if safe
 
 ### Triage labels
