@@ -40,7 +40,7 @@ An overarching goal made up of many **Issues**.
 _Avoid_: feature, milestone
 
 **Research issue**:
-An issue for an unknown that must be learned before dependent **Issues** can be planned or built.
+An issue for an unknown that must be learned before dependent **Issues** can be planned or built. Titled `Research: <question>`; its findings go in `docs/research/`.
 _Avoid_: spike, investigation
 
 **Verification mode**:
@@ -59,7 +59,7 @@ Where **Issues** and **Epics** live for a **Hackathon repo**: local markdown (de
 The user-invoked skill that applies the standardized files and runs round 1 of the interview to write the **MVP doc**, **Project section** and **Issue tracker** config, then flows straight into **hack-plan**.
 
 **hack-plan**:
-The user-invoked skill that runs rounds 2+ of the interview until the plan is complete, pushing **Issues**, **Epics** and **Research issues** to the **Issue tracker** and revising the **MVP doc** when scope changes. Can be re-run.
+The user-invoked skill that runs rounds 2+ of the interview until the plan is complete, pushing **Issues**, **Epics** and **Research issues** to the **Issue tracker** and revising the **MVP doc** when scope changes. Each round asks every open decision whose prerequisites are settled, up to 12 questions. Re-running it with a topic plans new work as a new **Epic** or stand-alone **Issue**.
 
 **hack-ship**:
 The user-invoked skill that verifies the app runs, reports loose ends, and writes submission assets.
