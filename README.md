@@ -1,13 +1,13 @@
 # hackathon-skills
 
-Agent skills that put a repo into **hackathon mode**. They guide any coding agent (Claude Code, Cursor, Codex) from idea to a working, submittable MVP in 24–48 hours. The defaults favor vertical slices and shipping a demo; the skills avoid premature abstractions and unrequested test suites.
+Agent skills that put a repo into **hackathon mode**. They guide any coding agent (Claude Code, Cursor, Codex) from idea to a working, submittable MVP in 24–48 hours. They help you plan the best version of your idea, then keep agents on that plan with small, reviewable commits and no unrequested test suites.
 
 ## Skills
 
 | Skill | What it does |
 | --- | --- |
 | `hack-init` | Lays down the standard setup files, interviews you for the MVP vision and setup, then flows straight into `hack-plan`. |
-| `hack-plan` | Keeps interviewing until the plan is complete, then pushes slice and research issues to your issue tracker. Safe to re-run. |
+| `hack-plan` | Keeps interviewing until the plan is complete, then pushes issues (grouped into epics where useful) and research issues to your issue tracker. Safe to re-run. |
 | `hack-ship` | Checks that the app runs, reports loose ends, and writes the README (plus a Devpost writeup when the format is known). |
 
 Flow: `hack-init` → `hack-plan` → build issue by issue → `hack-ship`.
