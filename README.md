@@ -1,6 +1,6 @@
 # hackathon-skills
 
-Agent skills that put a repo into **hackathon mode**. They guide any coding agent (Claude Code, Cursor, Codex) from idea to a working, submittable MVP in 24–48 hours. They help you plan the best version of your idea, then keep agents on that plan with small, reviewable commits and no unrequested test suites.
+Agent skills that put a repo into **hackathon mode**. They guide any coding agent (Claude Code, Codex, Antigravity CLI, Cursor, and others that read `.agents/skills`) from idea to a working, submittable MVP in 24–48 hours. They help you plan the best version of your idea, then keep agents on that plan with small, reviewable commits and no unrequested test suites.
 
 ## Skills
 
@@ -18,30 +18,35 @@ All skills are user-invoked only. Agents never trigger them on their own.
 
 ### Teams (recommended)
 
-Run this in your hackathon repo, then commit the result. Teammates get the skills on `git clone` with no extra step.
+One person runs this in the hackathon repo and commits the result. Every teammate gets the skills on `git clone`, whatever agent they use.
 
 ```sh
-npx skills add AP3008/hackathon-skills -a claude-code -a cursor -a codex -y
+npx skills add AP3008/hackathon-skills -a claude-code -a codex -a antigravity-cli -a cursor -y
 git add .agents/skills .claude/skills skills-lock.json
 ```
 
-To update later, run `npx skills update -p`.
+The skills land in `.agents/skills/`, which Codex, Antigravity CLI and Cursor read; `.claude/skills/` holds symlinks for Claude Code. Other agents that read `.agents/skills` work too.
 
-### Claude Code plugin (solo)
+To update later, run `npx skills update -p`, then re-run hack-init to bring the Hackathon rules in `AGENTS.md` up to date.
 
-```
-/plugin marketplace add AP3008/hackathon-skills
-/plugin install hackathon-skills@hackathon-skills
-```
+### Solo
 
-Each teammate must install the plugin themselves.
+These install for you only; nothing is committed, so teammates don't get the skills.
+
+- **Global, any agent**: `npx skills add AP3008/hackathon-skills -g -a claude-code -a codex -a antigravity-cli -a cursor -y`
+- **Claude Code plugin**:
+
+  ```
+  /plugin marketplace add AP3008/hackathon-skills
+  /plugin install hackathon-skills@hackathon-skills
+  ```
 
 ### Pin a version
 
 Every release is tagged `vX.Y.Z`. To pin one:
 
 ```sh
-npx skills add AP3008/hackathon-skills@v0.1.0 -a claude-code -a cursor -a codex -y
+npx skills add AP3008/hackathon-skills@v0.1.0 -a claude-code -a codex -a antigravity-cli -a cursor -y
 ```
 
 ```
@@ -53,8 +58,9 @@ npx skills add AP3008/hackathon-skills@v0.1.0 -a claude-code -a cursor -a codex 
 | Agent | Command |
 | --- | --- |
 | Claude Code | `/hack-init` (plugin: `/hackathon-skills:hack-init` always works) |
-| Cursor | `/hack-init` |
 | Codex | `$hack-init` |
+| Antigravity CLI | `/hack-init` |
+| Cursor | `/hack-init` |
 
 ## Troubleshooting
 
@@ -66,6 +72,8 @@ Create `skills/<name>/` containing:
 
 - `SKILL.md` with `name: <name>` and `disable-model-invocation: true`
 - `agents/openai.yaml` (copy an existing one; Codex needs it to stay user-invoked)
-- optional `scripts/` and `assets/`
+- optional `scripts/` and `assets/`. Refer to them by paths relative to the SKILL.md, never by an install location or an agent-specific variable.
+
+Tests live in `tests/`, outside `skills/`, so installs don't ship them. Run `sh tests/test-init.sh`.
 
 Then add a row to the Skills table above.
