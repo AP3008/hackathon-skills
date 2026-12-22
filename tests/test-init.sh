@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-init="$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)/init.sh"
+init="$(CDPATH='' cd -- "$(dirname -- "$0")/../skills/hack-init/scripts" && pwd)/init.sh"
 assets="$(dirname -- "$init")/../assets"
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
