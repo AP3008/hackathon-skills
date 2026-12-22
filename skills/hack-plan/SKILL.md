@@ -17,7 +17,7 @@ Read each of these, skipping what is already in context (as when hack-init hands
 - `docs/agents/issue-tracker.md`, the manual for this repo's tracker: every tracker operation and the issue format come from it
 - every issue in the tracker, open and closed
 
-If `docs/MVP.md` is missing or has an empty section, or `docs/agents/issue-tracker.md` is missing, stop and tell the user to run `/hack-init` first.
+If `docs/MVP.md` is missing or has an empty section, or `docs/agents/issue-tracker.md` is missing, stop and tell the user to run hack-init first (`/hack-init`, or `$hack-init` in Codex).
 
 Look up repo facts yourself (what is built, the stack, existing files), through a subagent when your agent has one. The user answers decisions; the repo answers facts.
 

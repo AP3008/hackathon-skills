@@ -10,6 +10,10 @@ A cross-agent skill package that puts a repo into hackathon mode and guides codi
 A project repo that has been initialized by **hack-init** and is therefore in **Hackathon mode**.
 _Avoid_: target repo, user repo
 
+**Teammate**:
+Anyone who clones a **Hackathon repo** and works in it, with any supported coding agent. People who contribute to this skill package are not Teammates.
+_Avoid_: user, collaborator
+
 **Hackathon mode**:
 The behavior every coding agent adopts while working inside a **Hackathon repo**, defined entirely by its **Hackathon rules**. It does not follow the user's agent outside that repo.
 _Avoid_: MVP mode, sprint mode

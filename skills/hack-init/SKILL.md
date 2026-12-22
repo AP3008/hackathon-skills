@@ -9,11 +9,11 @@ allowed-tools: Bash(sh "${CLAUDE_SKILL_DIR}/scripts/init.sh" *)
 
 Put the repo into hackathon mode and run round 1 of the interview: the MVP doc and all setup info. Then continue straight into hack-plan, which runs rounds 2+ in the same session. This skill writes docs and setup files only; run app code, scaffolders or installs only when the user explicitly asks.
 
-Every round follows the Rounds section of `../hack-plan/SKILL.md` (`${CLAUDE_SKILL_DIR}/../hack-plan/SKILL.md`). Read it before asking anything.
+Every round follows the Rounds section of `../hack-plan/SKILL.md`, relative to this skill's folder (the folder holding this SKILL.md). Read it before asking anything.
 
 ## 1. Run the setup script
 
-Run `sh "${CLAUDE_SKILL_DIR}/scripts/init.sh"` from the repo root. Other agents: the `scripts/init.sh` next to this SKILL.md (in npx installs, `.agents/skills/hack-init/scripts/init.sh`). It is safe to re-run: it creates missing files, refreshes the Hackathon rules block in AGENTS.md, and leaves everything else alone. Keep its output for the summary. If it fails, show its message and stop.
+From the repo root, run `sh "<this skill's folder>/scripts/init.sh"`. It is safe to re-run: it creates missing files, refreshes the Hackathon rules block in AGENTS.md, and leaves everything else alone. Keep its output for the summary. If it fails, show its message and stop.
 
 ## 2. Find what is missing
 
@@ -67,7 +67,7 @@ Ask the unanswered questions in one round, in this order:
   ```
 
   The Hackathon rules block and the Project section together stay within 60 lines. Leave the block between the `hackathon` markers and any content of the user's own as they are.
-- **`docs/agents/issue-tracker.md`**: copy `${CLAUDE_SKILL_DIR}/assets/issue-tracker/<local-md|github|mcp>.md` and fill in its specifics.
+- **`docs/agents/issue-tracker.md`**: copy `assets/issue-tracker/<local-md|github|mcp>.md` from this skill's folder and fill in its specifics.
 
 ## 6. Hand off
 

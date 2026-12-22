@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Check that a finished project is complete, then write the docs a submission needs. It works on any repo, whether or not hack-init set it up. This skill is a validator and a doc writer: it writes docs and issues, and changes code only for a loose end the user says to fix now.
 
-Every round follows the Rounds section of `../hack-plan/SKILL.md` (`${CLAUDE_SKILL_DIR}/../hack-plan/SKILL.md`), with no question cap: keep running rounds until every open question is settled. Read it before asking anything.
+Every round follows the Rounds section of `../hack-plan/SKILL.md`, relative to this skill's folder (the folder holding this SKILL.md), with no question cap: keep running rounds until every open question is settled. Read it before asking anything.
 
 A secret is named only by its kind and location ("OpenAI key, `.env` in a1b2c3"). Its value stays out of every message and file, prefix included.
 
