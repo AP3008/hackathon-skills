@@ -19,7 +19,7 @@ The behavior every coding agent adopts while working inside a **Hackathon repo**
 _Avoid_: MVP mode, sprint mode
 
 **Hackathon rules**:
-The standardized, script-owned section of a **Hackathon repo**'s AGENTS.md, identical across repos and refreshed on package updates. Agents never edit it.
+The standardized, script-owned section of a **Hackathon repo**'s AGENTS.md, identical across repos and refreshed to the installed version whenever **hack-init** re-runs. Agents never edit it.
 _Avoid_: philosophy, MVP rules
 
 **Project section**:

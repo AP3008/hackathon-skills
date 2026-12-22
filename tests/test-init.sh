@@ -62,10 +62,9 @@ refresh="$work/refresh"
 mkdir "$refresh"
 sed 's/^- Read `docs\/MVP.md`.*/- stale rule/' "$assets/AGENTS.md" > "$refresh/AGENTS.md"
 printf 'Stack: Next.js\n' >> "$refresh/AGENTS.md"
-(cd "$refresh" && sh "$init" --refresh > /dev/null)
-ok "refresh: stale rule replaced" has_no 'stale rule' "$refresh/AGENTS.md"
-ok "refresh: project section kept" grep -qxF 'Stack: Next.js' "$refresh/AGENTS.md"
-ok "refresh: touches only AGENTS.md" test ! -e "$refresh/CLAUDE.md" -a ! -e "$refresh/docs/MVP.md"
+(cd "$refresh" && sh "$init" > /dev/null)
+ok "re-run: stale rule replaced" has_no 'stale rule' "$refresh/AGENTS.md"
+ok "re-run: project section kept" grep -qxF 'Stack: Next.js' "$refresh/AGENTS.md"
 
 broken="$work/broken"
 mkdir "$broken"

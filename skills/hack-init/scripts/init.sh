@@ -1,13 +1,6 @@
 #!/bin/sh
 set -eu
 
-refresh=false
-case "${1:-}" in
-  "") ;;
-  --refresh) refresh=true ;;
-  *) echo "usage: init.sh [--refresh]" >&2; exit 2 ;;
-esac
-
 assets=$(CDPATH='' cd -- "$(dirname -- "$0")/../assets" && pwd)
 root=$(git rev-parse --show-toplevel 2>/dev/null || pwd)
 cd "$root"
@@ -103,8 +96,6 @@ sync_mvp() {
 
 echo "hack-init in $root"
 sync_rules
-if ! $refresh; then
-  sync_claude
-  sync_gitignore
-  sync_mvp
-fi
+sync_claude
+sync_gitignore
+sync_mvp
