@@ -39,6 +39,8 @@ The format of every round, in hack-plan and in hack-init's round 1.
 
 Map the plan as a **design tree**: every decision branches into the decisions that hang off it. The **frontier** is every decision whose prerequisites are settled: the questions you can ask now without guessing at answers you have not heard. Ask the whole frontier in one round, up to 12 questions. When the frontier holds more, ask the 12 that change the plan most and carry the rest to the next round. A question that depends on another still open this round belongs to a later round. Wait for the answers, recompute the frontier, and ask again. The frontier is empty when every branch is visited and nothing is silently assumed.
 
+The user can answer each question with yes, a veto, another option, or a request to discuss it. A question that needs more clarity goes back on the frontier, with a revised recommendation in the next round.
+
 Number each question, give your recommended answer, and word it so "yes" accepts the recommendation:
 
 ```
