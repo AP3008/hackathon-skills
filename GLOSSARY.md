@@ -62,5 +62,5 @@ The user-invoked skill that applies the standardized files and runs round 1 of t
 The user-invoked skill that runs rounds 2+ of the interview until the plan is complete, pushing **Issues**, **Epics** and **Research issues** to the **Issue tracker** and revising the **MVP doc** when scope changes. Each round asks every open decision whose prerequisites are settled, up to 12 questions. Re-running it with a topic plans new work as a new **Epic** or stand-alone **Issue**.
 
 **hack-ship**:
-The user-invoked skill that verifies the app runs, reports loose ends, and writes submission assets.
+The user-invoked skill that checks any finished project before submission: verifies it runs, scans for leaked secrets and loose ends, and writes the README plus a Devpost writeup from the pasted submission requirements.
 _Avoid_: polish, finalize
