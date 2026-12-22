@@ -8,7 +8,7 @@ Agent skills that put a repo into **hackathon mode**. They guide any coding agen
 | --- | --- |
 | `hack-init` | Lays down the standard setup files, interviews you for the MVP vision and setup, then flows straight into `hack-plan`. |
 | `hack-plan` | Keeps interviewing until the plan is complete, then pushes issues (grouped into epics where useful) and research issues to your issue tracker. Re-run it with a topic to plan new work. |
-| `hack-ship` | Checks that the app runs, reports loose ends, and writes the README (plus a Devpost writeup when the format is known). |
+| `hack-ship` | Works on any finished project: checks that it runs, scans for leaked secrets and loose ends (pushing the ones you pick as issues), and writes the README plus a Devpost writeup from your pasted submission requirements. |
 
 Flow: `hack-init` → `hack-plan` → build issue by issue → `hack-ship`.
 
